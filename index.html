@@ -360,6 +360,15 @@ nav img{transition:height .35s ease}
 .lineas .lnote{grid-column:1/-1;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--org);opacity:1;margin-top:6px}
 .mesa .lineas .k,.mesa .lineas .lnote{color:#5A1235}
 .mesa .lineas .lnote{padding-left:4px}
+.organico{margin:0 0 40px;padding:36px 36px 32px;border-radius:24px;background:rgba(255,246,236,.55);border:1px solid rgba(255,255,255,.5)}
+.organico .k{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#5A1235;font-weight:600}
+.organico h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1.1;margin:12px 0 12px;color:#2a0d1a}
+.organico h3 em{color:#8E2256}
+.organico .olead{max-width:860px;line-height:1.65;color:#3a1426}
+.organico .og{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px;padding-top:22px;border-top:1px solid rgba(90,18,53,.18)}
+.organico .og b{font-family:var(--serif);font-weight:400;font-size:22px;color:#5A1235}
+.organico .og p{margin-top:6px;font-size:15px;line-height:1.6;color:#3a1426}
+@media(max-width:860px){.organico .og{grid-template-columns:1fr}}
 .galeria{margin-top:44px}
 .galeria > .label{display:block;color:var(--org);margin:28px 0 14px}
 .galeria figure{margin:0;overflow:hidden;border-radius:18px;border:1px solid rgba(255,255,255,.16)}
@@ -728,7 +737,16 @@ nav .btn{white-space:nowrap;padding:11px 18px;font-size:13.5px}
     <div class="lineas r">
       <div class="ln"><span class="k">Línea 1 · Elena sola</span><h3>Los spots de Elena</h3><p>4 spots de 30 segundos, en vertical y horizontal. Elena en su día a día: su desayuno, su almuerzo, su tarde de trabajo. Siempre vuelve a Sofá Café.</p></div>
       <div class="ln"><span class="k">Línea 2 · Elena y sus amigas</span><h3>La miniserie Mesa 7</h3><p>5 episodios de 2 minutos. Las cinco amigas en la Mesa 7. Cada episodio, un plan de la semana.</p></div>
-      <p class="lnote">En las dos, la comida y el local de Sofá Café están siempre en la mesa.</p>
+    </div>
+    <div class="organico r">
+      <span class="k">La comida y el local, dentro de la historia</span>
+      <h3>Sofá Café no aparece en la historia. <em>Es la historia.</em></h3>
+      <p class="olead">Escribimos los guiones desde el local y desde la carta. Los platos, los tragos y los espacios de Sofá Café no son publicidad metida a la fuerza: son lo que las amigas piden, comparten y discuten en la mesa.</p>
+      <div class="og">
+        <div><b>El guion</b><p>Cada historia nace de un plan de Sofá Café y de lo que se sirve en él.</p></div>
+        <div><b>Los platos</b><p>Cada plato tiene su momento: el café y la torta en la mañana de Elena, las papas que Valeria pide para compartir porque no tiene un sol, el pedido que Lucía les controla a todas.</p></div>
+        <div><b>El local</b><p>El sofá, la Mesa 7, la luz cálida y Américo. Siempre se reconoce dónde estamos.</p></div>
+      </div>
     </div>
     <div class="twist r">
       <div class="card"><span class="k">La mesa</span><h3>Reserva la Mesa 7</h3><p>Cada local tiene su Mesa 7 real, marcada y reservable. El público no solo ve la serie: se sienta en ella.</p><span class="detalle">Solo se reserva completa: 5 personas, como en la serie.</span></div>
