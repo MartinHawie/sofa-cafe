@@ -514,6 +514,10 @@ nav .btn{white-space:nowrap;padding:11px 18px;font-size:13.5px}
   .wrap{padding:0 22px}
 }
 @media(max-width:560px){.ins,.pl{grid-template-columns:1fr}}
+/* PROTEGER */
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+img{-webkit-user-drag:none;user-drag:none}
 </style>
 
 
@@ -1159,5 +1163,6 @@ document.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',(
  p.addEventListener('click',e=>{if(e.target===p||e.target.closest('[data-closeb]'))c()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')c()});})();
 </script>
+<script>/* proteger */(()=>{const ok=e=>e.target.closest&&e.target.closest("input,textarea,select");["contextmenu","copy","cut","dragstart"].forEach(t=>document.addEventListener(t,e=>{if(!ok(e))e.preventDefault()}));document.addEventListener("selectstart",e=>{if(!ok(e))e.preventDefault()});document.addEventListener("keydown",e=>{const k=(e.key||"").toLowerCase();if((e.metaKey||e.ctrlKey)&&["c","x","s","u","p","a"].includes(k)&&!ok(e))e.preventDefault()})})();</script>
 </body>
 </html>
